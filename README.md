@@ -92,7 +92,7 @@ Furniture storefront with a warm, eco-inspired design, animated product transiti
 
 `Next.js 14` `TypeScript` `Bun` `Elysia` `Drizzle ORM` `PostgreSQL` `Zustand` `Zod`
 
-### Zare · Discord Server Assistant Bot (in progress)
+### Vexa · Discord Server Assistant Bot (in progress)
 
 Discord bot that runs my gaming community server: member moderation, squad organizing for Mobile Legends sessions, and DM invites.
 
@@ -123,7 +123,7 @@ Discord bot that runs my gaming community server: member moderation, squad organ
 ## Currently
 
 - Building **AgentMon**, now in beta: review and approve Claude Code actions from your phone
-- Building **Zare**, a Discord bot for my gaming community
+- Building **Vexa**, a Discord bot for my gaming community
 - Deepening backend skills with Node.js and Express
 - Continuing **Loka Living** on a TypeScript backend (Bun + Elysia + Drizzle)
 - Practicing data structures and algorithms
