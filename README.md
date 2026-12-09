@@ -70,16 +70,19 @@ Dashboard for boarding house owners to manage properties, tenants, and invoices.
 
 `Next.js 16` `React 19` `TypeScript` `Tailwind v4` `TanStack Query` `Laravel` `Recharts`
 
-### AgentMon · Review Layer for AI Coding Agents (in progress, private until beta)
+### AgentMon · Approve AI Coding Agent Actions from Your Phone (beta)
 
-Local-first tool for reviewing what coding agents like Claude Code want to do, with risk levels and policy rules instead of blind approvals.
+Local-first review layer for Claude Code: file changes are held until you review them from your phone, with risk levels, per-hunk diffs, and one-tap rollback instead of blind approvals.
 
-- Local daemon that receives Claude Code HTTP hooks, bound to `127.0.0.1` only
-- Layered request checks: Host validation against DNS rebinding, browser request rejection, and bearer token auth
-- Privacy by default: logs record event and tool names, never code or commands
-- Shared event contract in a pnpm monorepo, built issue by issue through pull requests
+**[Repo](https://github.com/saifudinreza/agentmon)**
 
-`TypeScript` `pnpm workspaces` `Vitest` `Claude Code Hooks`
+- Local daemon receives Claude Code HTTP hooks, bound to `127.0.0.1` only
+- Mobile PWA: per-hunk diff review, partial accept or reject with a reason the agent reads, swipe gestures
+- Risk levels (low, medium, high) with reasons, plus policy rules to auto-approve clearly safe actions
+- Turn review after the agent finishes: recap, combined diff, feedback, and rollback to before the turn
+- Layered request checks (Host validation against DNS rebinding, browser request rejection, bearer token auth); logs never record code or commands
+
+`TypeScript` `pnpm workspaces` `PWA` `Vitest` `Claude Code Hooks`
 
 ### Loka Living · Furniture E-Commerce (in progress)
 
@@ -88,6 +91,18 @@ Furniture storefront with a warm, eco-inspired design, animated product transiti
 **[Repo](https://github.com/saifudinreza/Loka-living)**
 
 `Next.js 14` `TypeScript` `Bun` `Elysia` `Drizzle ORM` `PostgreSQL` `Zustand` `Zod`
+
+### Zare · Discord Server Assistant Bot (in progress)
+
+Discord bot that runs my gaming community server: member moderation, squad organizing for Mobile Legends sessions, and DM invites.
+
+**[Repo](https://github.com/saifudinreza/z-bot)**
+
+- 17 slash commands: member management (kick, ban, timeout, role, nick) and squad tools (lobby, squad, schedule, invites, stats)
+- Queued DM invites and confirmation prompts on destructive actions
+- SQLite persistence via better-sqlite3, tests with the Node test runner, runs as a systemd service
+
+`Node.js 22` `discord.js v14` `SQLite` `node:test` `systemd`
 
 ## Tech Stack
 
@@ -99,14 +114,17 @@ Furniture storefront with a warm, eco-inspired design, animated product transiti
 |---|---|
 | **Languages** | PHP, TypeScript, JavaScript, SQL |
 | **Frontend** | Next.js, React, Tailwind CSS, Zustand, TanStack Query |
-| **Backend** | Laravel (Sanctum, REST API), Bun + Elysia, Drizzle ORM |
-| **Database** | MySQL, PostgreSQL |
-| **Integrations** | Midtrans, Groq API, Google OAuth, Fonnte WhatsApp, Claude Code Hooks |
-| **DevOps** | Docker, Nginx, Vercel, Railway, Render, Git |
+| **Backend** | Laravel (Sanctum, REST API), Node.js (Express, discord.js), Bun + Elysia, Drizzle ORM |
+| **Database** | MySQL, PostgreSQL, SQLite |
+| **Integrations** | Midtrans, Groq API, Google OAuth, Fonnte WhatsApp, Discord API, Claude Code Hooks |
+| **DevOps** | Docker, Nginx, Vercel, Railway, Render, systemd, Git |
+| **Testing** | Vitest, Node test runner |
 
 ## Currently
 
-- Building **AgentMon**, a local-first review layer for AI coding agents
+- Building **AgentMon**, now in beta: review and approve Claude Code actions from your phone
+- Building **Zare**, a Discord bot for my gaming community
+- Deepening backend skills with Node.js and Express
 - Continuing **Loka Living** on a TypeScript backend (Bun + Elysia + Drizzle)
 - Practicing data structures and algorithms
 
